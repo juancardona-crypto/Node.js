@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos personalizados</title>
+</head>
+<body>
+    <h1>Aprendienso nodeJS</h1>
+    <button id="btn">click</button>
+    <script>
+        const btn = document.querySelector('#btn')
+        // btn.addEventListener('click', function(){
+        //     alert('evento de escucha de click')
+        // })
+        // btn.addEventListener('dblclick', function(){
+        //     alert('evento de escucha doble click')
+        // })
+        btn.addEventListener('mouseover', function(){
+            alert('evento de escucha de entrada de mouse')
+        })
+        btn.addEventListener('mouseout', function(){
+            alert('evento de escucha de salida de mouse')
+        })
+        btn.addEventListener('contextmenu', function(e){
+            e.preventDefault();
+            alert('evento de escucha de click derecho')
+        })
+    </script>
+</body>
+</html>
